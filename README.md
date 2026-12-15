@@ -165,7 +165,7 @@ ruff check .
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+All rights reserved. Contact me if you'd like to use it.
 
 ## Author
 
