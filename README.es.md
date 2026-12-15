@@ -189,7 +189,7 @@ ruff format .
 
 ## Licencia
 
-MIT — ver [LICENSE](LICENSE).
+Todos los derechos reservados. Escríbeme si quieres usarlo.
 
 ## Autora
 
