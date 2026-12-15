@@ -7,7 +7,6 @@ name = "dbwhisperer"
 version = "0.1.0"
 description = "Talk to your SQL database in natural language. Powered by Claude."
 readme = "README.md"
-license = { text = "MIT" }
 authors = [
     { name = "María Udrea" }
 ]
@@ -17,7 +16,6 @@ classifiers = [
     "Development Status :: 3 - Alpha",
     "Environment :: Console",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
